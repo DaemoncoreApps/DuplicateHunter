@@ -5,7 +5,7 @@
   "description": "Private, offline duplicate discovery and reversible file cleanup for Windows.",
   "author": "DaemonCore",
   "license": "UNLICENSED",
-  "private": true,
+  "private": false,
   "engines": {
     "node": ">=24.11.0"
   },
